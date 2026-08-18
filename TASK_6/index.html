@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>KLU Calculator</title>
+
+    <style>
+        body {
+            font-family: Arial;
+            text-align: center;
+            background-color: lightgray;
+            padding: 40px;
+        }
+
+        .box {
+            width: 400px;
+            margin: auto;
+            background-color: white;
+            padding: 25px;
+            border-radius: 10px;
+        }
+
+        input {
+            width: 80%;
+            padding: 10px;
+            margin: 8px;
+        }
+
+        button {
+            padding: 10px 15px;
+            margin: 5px;
+            cursor: pointer;
+        }
+
+        #answer {
+            font-size: 20px;
+            font-weight: bold;
+            margin: 20px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="box">
+
+        <h1>KLU Calculator</h1>
+
+        <input type="number" id="valueA" placeholder="Enter first number">
+
+        <input type="number" id="valueB" placeholder="Enter second number">
+
+        <div id="answer">
+            Result: 0
+        </div>
+
+        <h3>Internal JavaScript</h3>
+
+        <button onclick="addition()">Add</button>
+        <button onclick="subtraction()">Subtract</button>
+
+        <h3>External JavaScript</h3>
+
+        <button id="multiplyBtn">Multiply</button>
+        <button id="divideBtn">Divide</button>
+
+        <h3>Inline JavaScript</h3>
+
+        <button
+            onclick="
+                document.getElementById('valueA').value =
+                Number(document.getElementById('valueA').value) + 1;
+            "
+        >
+            Increase First Number
+        </button>
+
+        <button
+            onclick="
+                document.getElementById('valueA').value =
+                Number(document.getElementById('valueA').value) - 1;
+            "
+        >
+            Decrease First Number
+        </button>
+
+        <button
+            onclick="
+                document.getElementById('valueA').value = '';
+                document.getElementById('valueB').value = '';
+                document.getElementById('answer').textContent = 'Result: 0';
+            "
+        >
+            Clear
+        </button>
+
+    </div>
+
+
+    <!-- INTERNAL JAVASCRIPT -->
+
+    <script>
+
+        function addition() {
+
+            let first =
+                Number(document.getElementById("valueA").value);
+
+            let second =
+                Number(document.getElementById("valueB").value);
+
+            document.getElementById("answer").textContent =
+                "Result: " + (first + second);
+        }
+
+
+        function subtraction() {
+
+            let first =
+                Number(document.getElementById("valueA").value);
+
+            let second =
+                Number(document.getElementById("valueB").value);
+
+            document.getElementById("answer").textContent =
+                "Result: " + (first - second);
+        }
+
+    </script>
+
+
+    <!-- EXTERNAL JAVASCRIPT -->
+
+    <script src="calculator.js"></script>
+
+</body>
+
+</html>

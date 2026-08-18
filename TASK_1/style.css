@@ -1,0 +1,22 @@
+body {
+    font-family: Arial;
+    background-color: lightgray;
+    text-align: center;
+    padding: 50px;
+}
+
+.profile {
+    background-color: rgb(151, 74, 74);
+    width: 500px;
+    margin: auto;
+    padding: 30px;
+    border-radius: 10px;
+}
+
+h1 {
+    color: blue;
+}
+
+h2 {
+    color: darkblue;
+}
